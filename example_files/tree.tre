@@ -1,0 +1,52 @@
+#NEXUS
+[ID: 3531824886]
+begin taxa;
+	dimensions ntax=20;
+	taxlabels
+		Neofusicoccum_algeriense_CAA322
+		Neofusicoccum_parvum_CMW14085
+		Neofusicoccum_kwambonambiense_CMW14023
+		Neofusicoccum_kwambonambiense_CAA755
+		Neofusicoccum_kwambonambiense_CMW14155
+		Neofusicoccum_umdonicola_CMW14058
+		Neofusicoccum_cordaticola_CMW13992
+		Neofusicoccum_cordaticola_CMW14124
+		Neofusicoccum_mediterraneum_CAA001
+		Neofusicoccum_luteum_CAA628
+		Neofusicoccum_luteum_CMW9076
+		Neofusicoccum_cryptoaustrale_LM03
+		Neofusicoccum_australe_CAA455
+		Neofusicoccum_australe_CAA434
+		Neofusicoccum_eucalyptorum_CAA709
+		Neofusicoccum_eucalyptorum_CAA511
+		Neofusicoccum_eucalyptorum_CAA713
+		Neofusicoccum_yunnanense_CSF6142
+		Neofusicoccum_mediterraneum_P58
+		Neofusicoccum_parvum_PL104
+		;
+end;
+begin trees;
+	translate
+		1	Neofusicoccum_algeriense_CAA322,
+		2	Neofusicoccum_parvum_CMW14085,
+		3	Neofusicoccum_kwambonambiense_CMW14023,
+		4	Neofusicoccum_kwambonambiense_CAA755,
+		5	Neofusicoccum_kwambonambiense_CMW14155,
+		6	Neofusicoccum_umdonicola_CMW14058,
+		7	Neofusicoccum_cordaticola_CMW13992,
+		8	Neofusicoccum_cordaticola_CMW14124,
+		9	Neofusicoccum_mediterraneum_CAA001,
+		10	Neofusicoccum_luteum_CAA628,
+		11	Neofusicoccum_luteum_CMW9076,
+		12	Neofusicoccum_cryptoaustrale_LM03,
+		13	Neofusicoccum_australe_CAA455,
+		14	Neofusicoccum_australe_CAA434,
+		15	Neofusicoccum_eucalyptorum_CAA709,
+		16	Neofusicoccum_eucalyptorum_CAA511,
+		17	Neofusicoccum_eucalyptorum_CAA713,
+		18	Neofusicoccum_yunnanense_CSF6142,
+		19	Neofusicoccum_mediterraneum_P58,
+		20	Neofusicoccum_parvum_PL104
+		;
+   tree con_50_majrule = [&U] (1[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:4.362097e-04[&length_mean=6.27189793e-04,length_median=4.36209700e-04,length_95%HPD={3.61502100e-07,1.85024100e-03}],20[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:5.365983e-04[&length_mean=7.98202122e-04,length_median=5.36598300e-04,length_95%HPD={5.29634700e-07,2.42355700e-03}],(2[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:4.162717e-03[&length_mean=4.39096831e-03,length_median=4.16271700e-03,length_95%HPD={1.44740200e-03,7.72417500e-03}],((3[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:1.069013e-03[&length_mean=1.24982737e-03,length_median=1.06901300e-03,length_95%HPD={5.97467600e-05,2.94280900e-03}],4[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:1.083279e-03[&length_mean=1.28802540e-03,length_median=1.08327900e-03,length_95%HPD={2.68084500e-05,3.12544700e-03}],5[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:2.282177e-03[&length_mean=2.49882216e-03,length_median=2.28217700e-03,length_95%HPD={4.83143600e-04,4.95543800e-03}])[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:3.637148e-03[&length_mean=3.90329290e-03,length_median=3.63714800e-03,length_95%HPD={9.81628700e-04,6.97294400e-03}],((6[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:2.600125e-03[&length_mean=2.83864884e-03,length_median=2.60012500e-03,length_95%HPD={1.20665300e-04,5.93693900e-03}],(((9[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:8.141304e-04[&length_mean=1.15491596e-03,length_median=8.14130400e-04,length_95%HPD={5.11522700e-07,3.46880100e-03}],19[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:6.240384e-04[&length_mean=9.06742272e-04,length_median=6.24038400e-04,length_95%HPD={8.60343800e-07,2.76019200e-03}])[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:3.749034e-02[&length_mean=3.78082907e-02,length_median=3.74903400e-02,length_95%HPD={2.70521500e-02,5.04835900e-02}],(((10[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:1.487084e-03[&length_mean=1.76153630e-03,length_median=1.48708400e-03,length_95%HPD={4.56388400e-05,4.22227800e-03}],11[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:6.096937e-04[&length_mean=8.75876428e-04,length_median=6.09693700e-04,length_95%HPD={4.57669600e-07,2.59717600e-03}])[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:6.013319e-03[&length_mean=6.26012300e-03,length_median=6.01331900e-03,length_95%HPD={2.19621600e-03,1.10059400e-02}],(13[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:7.640088e-04[&length_mean=1.09497738e-03,length_median=7.64008800e-04,length_95%HPD={1.22383800e-07,3.24238000e-03}],14[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:1.478397e-03[&length_mean=1.77520604e-03,length_median=1.47839700e-03,length_95%HPD={1.63551200e-05,4.18178300e-03}])[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:3.966386e-03[&length_mean=4.27321462e-03,length_median=3.96638600e-03,length_95%HPD={9.17241700e-04,8.33435700e-03}])[&prob=9.87674883e-01,prob_stddev=4.71090460e-04,prob_range={9.87341772e-01,9.88007995e-01},prob(percent)="99",prob+-sd="99+-0"]:3.488735e-03[&length_mean=3.80605793e-03,length_median=3.48873500e-03,length_95%HPD={4.33398300e-04,7.79599300e-03}],12[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:8.778647e-03[&length_mean=9.13778530e-03,length_median=8.77864700e-03,length_95%HPD={3.38955100e-03,1.55462400e-02}])[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:4.649945e-02[&length_mean=4.68673574e-02,length_median=4.64994500e-02,length_95%HPD={3.38827700e-02,5.99249100e-02}])[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:4.623975e-02[&length_mean=4.64705812e-02,length_median=4.62397500e-02,length_95%HPD={3.16479100e-02,6.04793700e-02}],(15[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:4.568671e-04[&length_mean=6.71997697e-04,length_median=4.56867100e-04,length_95%HPD={2.64569700e-07,2.02237700e-03}],16[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:4.748808e-04[&length_mean=6.91216477e-04,length_median=4.74880800e-04,length_95%HPD={3.01545300e-07,2.07181000e-03}],17[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:4.953549e-04[&length_mean=7.15965780e-04,length_median=4.95354900e-04,length_95%HPD={5.81602400e-07,2.17736500e-03}])[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:1.030778e-01[&length_mean=1.03538022e-01,length_median=1.03077800e-01,length_95%HPD={8.12070400e-02,1.23808800e-01}])[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:1.040489e-01[&length_mean=1.04312888e-01,length_median=1.04048900e-01,length_95%HPD={8.34470400e-02,1.25458100e-01}])[&prob=7.80479680e-01,prob_stddev=5.18199507e-03,prob_range={7.76815456e-01,7.84143904e-01},prob(percent)="78",prob+-sd="78+-1"]:1.707847e-03[&length_mean=1.95811941e-03,length_median=1.70784700e-03,length_95%HPD={1.05816900e-05,4.42346100e-03}],(7[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:4.410595e-04[&length_mean=6.36363965e-04,length_median=4.41059500e-04,length_95%HPD={1.51054200e-07,1.92304900e-03}],8[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:4.413285e-04[&length_mean=6.26583392e-04,length_median=4.41328500e-04,length_95%HPD={1.71649100e-07,1.87345500e-03}])[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:3.606845e-03[&length_mean=3.83532296e-03,length_median=3.60684500e-03,length_95%HPD={1.17980300e-03,6.96765300e-03}])[&prob=7.75483011e-01,prob_stddev=1.13061711e-02,prob_range={7.67488341e-01,7.83477682e-01},prob(percent)="78",prob+-sd="78+-1"]:9.667097e-04[&length_mean=1.16736296e-03,length_median=9.66709700e-04,length_95%HPD={2.89438900e-06,2.82187100e-03}])[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:5.511638e-03[&length_mean=5.70658123e-03,length_median=5.51163800e-03,length_95%HPD={2.20029700e-03,9.36559500e-03}],18[&prob=1.00000000e+00,prob_stddev=0.00000000e+00,prob_range={1.00000000e+00,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:5.815125e-04[&length_mean=8.47022427e-04,length_median=5.81512500e-04,length_95%HPD={2.13561100e-07,2.56396000e-03}])[&prob=9.99666889e-01,prob_stddev=4.71090460e-04,prob_range={9.99333777e-01,1.00000000e+00},prob(percent)="100",prob+-sd="100+-0"]:1.698326e-03[&length_mean=1.89731088e-03,length_median=1.69832600e-03,length_95%HPD={2.11362700e-04,3.97851200e-03}]);
+end;
